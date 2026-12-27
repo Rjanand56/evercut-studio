@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# EverCut runtime data (regenerated automatically)
+.cache/
+scratch/
+
+# User-generated output
+exports/*
+!exports/.gitkeep
+projects/recordings/
+projects/backups/
+projects/downloads/
+projects/ai_music/
+projects/ai_sfx/
+projects/ai_video/
+projects/voiceovers/
+projects/templates/*.evercut
+
+# Partial downloads / renders
+*.part
+*.part.mp4
+*.tmp
+
+# Local secrets / environment
+.env
+settings.json
