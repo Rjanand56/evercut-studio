@@ -1,9 +1,7 @@
 # EverCut Studio
 
-A lightweight, original desktop video editor modelled on the workflow and feature taxonomy of
-**Wondershare Filmora 16** — built from scratch in Python + Tkinter, powered by FFmpeg, with 100 %
-in-house generated assets, so it runs smoothly on modest laptops (target: 3.5 GB RAM, AMD A6-7310 APU,
-no dGPU).
+A lightweight, original desktop video editor modelled on the workflow and feature taxonomy — built from scratch in Python + Tkinter, powered by FFmpeg, with 100 %
+in-house generated assets, so it runs smoothly on modest devices
 
 ![EverCut Studio](docs/screenshot.png)
 
